@@ -1,0 +1,39 @@
+{
+  "name": "jarvis-assistant",
+  "version": "1.0.0",
+  "description": "A sassy AI voice assistant for Windows powered by Gemini Live API",
+  "main": "main.js",
+  "author": "You",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "dependencies": {
+    "@google/genai": "^1.30.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.you.jarvisassistant",
+    "productName": "Jarvis Assistant",
+    "win": {
+      "target": "nsis"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*",
+      "renderer/**/*",
+      "package.json"
+    ]
+  },
+  "allowScripts": {
+    "@google/genai@1.52.0": true,
+    "electron@31.7.7": true,
+    "protobufjs@7.6.5": true
+  }
+}

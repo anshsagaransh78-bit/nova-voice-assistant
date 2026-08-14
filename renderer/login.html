@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nova — Sign In</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="login-screen">
+    <div class="login-card">
+      <div class="brand">
+        <div class="brand-orb"></div>
+        <h1>NOVA</h1>
+        <p class="tagline">Your PC. Your rules. My attitude.</p>
+      </div>
+
+      <div id="setup-view" class="hidden">
+        <p class="hint">First time here? Let's set you up, Boss.</p>
+        <input id="setup-name" type="text" placeholder="What should I call you?" maxlength="30" />
+        <input id="setup-pin" type="password" placeholder="Create a PIN (4+ digits)" maxlength="12" inputmode="numeric" />
+        <input id="setup-pin-confirm" type="password" placeholder="Confirm PIN" maxlength="12" inputmode="numeric" />
+        <button id="setup-btn">Set Me Up</button>
+        <p id="setup-error" class="error"></p>
+      </div>
+
+      <div id="login-view" class="hidden">
+        <p class="hint" id="welcome-back-text">Welcome back.</p>
+        <input id="login-pin" type="password" placeholder="Enter PIN" maxlength="12" inputmode="numeric" />
+        <button id="login-btn">Unlock</button>
+        <p id="login-error" class="error"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>

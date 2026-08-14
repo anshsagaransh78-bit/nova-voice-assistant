@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nova</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-screen">
+    <div class="top-bar">
+      <span class="status-pill" id="status-pill">Idle</span>
+      <button class="logout-btn" id="logout-btn" title="Lock">🔒</button>
+    </div>
+
+    <div class="core-wrap">
+      <div class="ring ring-outer" id="ring-outer"></div>
+      <div class="ring ring-mid" id="ring-mid"></div>
+      <canvas id="waveform" width="300" height="300"></canvas>
+
+      <button id="mic-btn" class="mic-btn" aria-label="Talk to Nova">
+        <svg viewBox="0 0 24 24" width="34" height="34">
+          <path fill="currentColor" d="M12 14a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v5a3 3 0 0 0 3 3Z"/>
+          <path fill="currentColor" d="M19 11a1 1 0 0 0-2 0 5 5 0 0 1-10 0 1 1 0 0 0-2 0 7 7 0 0 0 6 6.92V20H9a1 1 0 0 0 0 2h6a1 1 0 0 0 0-2h-2v-2.08A7 7 0 0 0 19 11Z"/>
+        </svg>
+      </button>
+    </div>
+
+    <p class="state-text" id="state-text">Tap to wake me up, Boss.</p>
+  </div>
+
+  <script src="audioStreamer.js"></script>
+  <script src="liveSession.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
